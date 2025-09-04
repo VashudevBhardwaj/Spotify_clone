@@ -15,6 +15,6 @@ This project focuses on recreating the look and feel of Spotify’s web player i
 
 ## 🛠️ Technologies Used
 - **HTML5**
-- **CSS3** (Flexbox, Grid, Media Queries)
+- **CSS3** (Flexbox, Media Queries)
 
 ---
