@@ -1,0 +1,306 @@
+body{
+    margin: 0;
+    background-color: black;
+    font-family: "Montserrat", sans-serif;
+    overflow: hidden;
+}
+
+.main{
+    display: flex;
+    padding: 0.5rem;
+}
+
+.sidebar{
+    width:340px;
+    height: 100vh;
+    background-color: #000;
+    border-radius: 1rem;
+    margin-right: 0.5rem;
+}
+
+.main-content{
+    flex:1;
+    height: 100vh;
+    background-color: #121212;
+    border-radius: 1rem;
+    overflow: auto;
+    color: white;
+}
+
+.music-player{
+    position: fixed;
+    height: 72px;
+    bottom: 0;
+    width: 100%;
+    background-color: black;
+
+}
+
+.nav{
+    height: 5rem;
+    padding: 0.5rem 0.75rem;
+    display: flex;
+    border-radius: 1rem;
+    color: white;
+    background-color: #121212;
+    flex-direction: column;
+    line-height: 1.5rem;
+    justify-content: space-evenly;
+    font-size: 1.3rem;
+}
+
+.nav .home{
+    margin-left: 2rem;
+    opacity: 1;
+}
+
+.nav .search{
+    margin-left: 2rem;
+    opacity: 0.7;
+}
+
+.nav .search:hover{
+    opacity: 1;
+}
+
+.nav a{
+    margin-left: 1rem;
+    color: white;
+    text-decoration: none;
+}
+
+.library{
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    background-color: #121212;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    border-radius: 1rem;
+    color: white;
+    font-size: 1.3rem;
+    
+}
+.option{
+    padding: 0.5rem 0.75rem;
+    display: flex;
+    height: 2rem;
+    justify-content: space-between;
+}
+
+.lib-option img{
+    height: 1.3rem;
+    width: 1.3rem;
+}
+
+.lib-option a{
+    color: white;
+    text-decoration: none;
+}
+
+.lib-option{
+    opacity: 0.7;
+}
+
+.lib-option:hover{
+    opacity: 1;
+}
+
+.icons{
+    width: 5rem;
+    display: flex;
+    justify-content: space-around;
+}
+
+.icons i{
+    
+    opacity: 0.7;
+}
+
+.icons i:hover{
+    opacity: 1;
+}
+
+.boxes{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.box1{
+    margin: 0.5rem 0 0.5rem 0;
+    background-color: #232323;
+    border-radius: 1rem;
+    padding: 1rem;
+
+}
+.p1{
+    font-size: 1.5rem;
+}
+.p2{
+    font-size: 0.9rem;
+}
+
+.box1 button{
+    border: none;
+    background-color: white;
+    border-radius: 2rem;
+    height: 2rem;
+    width: fit-content;
+    font-weight: 600;
+}
+
+.sticky-nav{
+    margin-top: 1rem;
+    display: flex;
+    position: sticky;
+    top: 0;
+    justify-content: space-between;
+    background-color: #121212;
+    z-index: 10;
+
+}
+
+.left-right{
+    width: 5rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.left-right img{
+    border: #000;
+}
+.link{
+
+    width: 23rem;
+    display: flex;
+    justify-content: space-evenly;
+}
+.link i{
+    font-size: 1.7rem;
+}
+.link button{
+    border: none;
+    background-color: white;
+    border-radius: 2rem;
+    height: 2rem;
+    width: fit-content;
+    font-weight: 600;
+}
+
+.album{
+    margin-top: 2rem;
+}
+.container-flex{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+.card{
+    margin-left: 1rem;
+    width: 150px;
+    border: 1rem;
+    background-color: #121212;
+    border-radius: 1rem;
+    padding: 1rem;
+    transition: 0.2s;
+}
+.card:hover{
+    background-color: #232323;
+}
+.card img{
+    width: 100%;
+    border-radius: 1rem;
+}
+.card-name{
+    font-size: 1.1rem;
+    font-weight:600;
+
+}
+
+.card-info{
+    font-size: .75rem;
+    opacity: 0.7;
+}
+
+.space{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;  
+}
+
+.line{
+    width: 80%;
+    height: 100px;
+    border-top: 1px solid white;  
+    opacity: 0.6;
+}
+.music-player{
+    display: flex;
+
+}
+.playing-album{
+    width: 25%;
+    background-color: #232323;
+    display: flex;
+    padding: 0.5rem;
+
+}
+.playing-album img{
+    height: 3.5rem;
+    width: 3.5rem;
+    margin-right: 2rem;
+}
+.playing_icons{
+    color: white;
+    font-weight: 400;
+    padding-top: 0.8rem;
+    font-size: 1.5rem;
+    margin-left: 4rem;
+}
+.playing_song{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+}
+.s_name{
+    font-size: 1rem;
+    font-weight: 600;
+}
+.s_singer{
+    font-size: .7rem;
+
+}
+.audio-control
+{
+    width: 50%;
+    background-color: #232323;
+}
+.additional-control{
+    width: 25%;
+    background-color: #232323;
+}
+.au{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.au1{
+    padding-top: 0.8rem;
+    width: 60%;
+    display: flex;
+    justify-content: space-evenly;
+}
+.au1 img{
+    opacity: 0.7;
+    height:1.5rem; 
+    width:1.5rem;
+}
+
+.au1 img:hover{
+    opacity: 1;
+}
